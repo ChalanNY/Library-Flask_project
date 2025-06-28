@@ -1,0 +1,51 @@
+<!-- templates/reg.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register Book</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card shadow rounded">
+                    <div class="card-body">
+                        <h3 class="card-title text-center text-primary mb-4">📖 Register a Book</h3>
+                        <form action="/details" method="POST">
+                            <div class="mb-3">
+                                <label for="author" class="form-label">Author</label>
+                                <input type="text" name="author" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="book" class="form-label">Book Title</label>
+                                <input type="text" name="book" class="form-control" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="read" class="form-label">Have you read it?</label>
+                                <select name="read" class="form-select" required>
+                                    <option value="">Choose an option</option>
+                                    <option value="Yes">Yes</option>
+                                    <option value="No">No</option>
+                                </select>
+                            </div>
+                            <div class="d-grid">
+                                <input type="submit" value="Submit" class="btn btn-success">
+                            </div>
+                        </form>
+                        <div class="text-center mt-3">
+                            <a href="/view" class="btn btn-outline-primary btn-sm">View All Books</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Optional Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
